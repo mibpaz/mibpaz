@@ -66,7 +66,7 @@ I'm a 24-year-old Computer Science B.Sc at UFAL (Federal University of Alagoas, 
 
 <p align=center>
   <a href="https://github.com/mipbaz/github-readme-stats" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api?username=mipbaz&theme=dracula&show_icons=true" alt="Isadora's GitHub stats">
+    <img src="https://github-stats-extended.vercel.app/api?username=mipbaz&theme=dracula&show_icons=true" alt="Isadora's GitHub stats">
   </a>
 </p>
 
@@ -74,7 +74,7 @@ I'm a 24-year-old Computer Science B.Sc at UFAL (Federal University of Alagoas, 
 
 <p align=center>
   <a href="https://github.com/mipbaz/github-readme-stats" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mipbaz&theme=dracula&show_icons=true&hide=css&layout=compact" alt="Top Languages">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mipbaz&theme=dracula&show_icons=true&hide=css&layout=compact" alt="Top Languages">
   </a>
 </p>
 
