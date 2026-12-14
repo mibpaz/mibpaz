@@ -57,24 +57,24 @@ I'm a 24-year-old Computer Science B.Sc at UFAL (Federal University of Alagoas, 
 --------
 
 <p align=center>
-  <a href="https://github.com/mipbaz/github-profile-trophy" target="_blank">
-    <img src="https://github-profile-trophy.vercel.app/?username=mipbaz&theme=dracula" alt="trophy">
+  <a href="https://github.com/mibpaz/github-profile-trophy" target="_blank">
+    <img src="https://github-profile-trophy.vercel.app/?username=mibpaz&theme=dracula" alt="trophy">
   </a>
 </p>
 
 -------
 
 <p align=center>
-  <a href="https://github.com/mipbaz/github-readme-stats" target="_blank">
-    <img src="https://github-stats-extended.vercel.app/api?username=mipbaz&theme=dracula&show_icons=true" alt="Isadora's GitHub stats">
+  <a href="https://github.com/mibpaz/github-readme-stats" target="_blank">
+    <img src="https://github-stats-extended.vercel.app/api?username=mibpaz&theme=dracula&show_icons=true" alt="Isadora's GitHub stats">
   </a>
 </p>
 
 -------
 
 <p align=center>
-  <a href="https://github.com/mipbaz/github-readme-stats" target="_blank">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mipbaz&theme=dracula&show_icons=true&hide=css&layout=compact" alt="Top Languages">
+  <a href="https://github.com/mibpaz/github-readme-stats" target="_blank">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mibpaz&theme=dracula&show_icons=true&hide=css&layout=compact" alt="Top Languages">
   </a>
 </p>
 
